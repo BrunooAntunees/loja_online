@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PIXEL KINGDOM</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .card-link:focus, .card-link:active {
+            box-shadow: 0 10px 15px -3px rgba(139, 92, 246, 0.4), 0 4px 6px -2px rgba(139, 92, 246, 0.2);
+            transform: translateY(-8px);
+            transition: transform 0.3s, box-shadow 0.3s;
+            outline: none;
+        }
+    </style>
+</head>
+<body class="bg-gradient-to-br from-gray-900 via-purple-900 to-black text-white font-sans">
+    
+    <header class="bg-gray-900/70 backdrop-blur-md sticky top-0 z-50 shadow-md p-4 flex justify-between items-center">
+        <h1 class="text-2xl font-bold text-purple-400">PIXEL KINGDOM</h1>
+        <nav class="space-x-4 hidden md:flex" aria-label="Navegação Principal">
+            <a href="#sobre" class="hover:text-purple-300 transition">Sobre</a>
+            <a href="#acessorios" class="hover:text-purple-300 transition">Acessórios</a>
+            <a href="#jogos" class="hover:text-purple-300 transition">Jogos</a>
+        </nav>
+    </header>
+
+    <section id="sobre" class="py-16 px-6 md:px-16" aria-labelledby="sobre-titulo">
+        <h2 id="sobre-titulo" class="sr-only">Sobre a Loja</h2>
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+            <div class="transform hover:scale-105 transition duration-500">
+                <img src="imagens/loja de games.png"
+     alt="Interior de uma loja gamer com iluminação roxa e azul neon."
+     class="rounded-2xl shadow-2xl max-w-lg mx-auto block">
+            </div>
+            <div class="animate-fadeIn">
+                <h3 class="text-4xl font-bold text-purple-400 mb-4">Sobre a Loja</h3>
+                <p class="text-gray-300 leading-relaxed">
+                    Somos completamente apaixonados por games e tecnologia, e nossa missão é trazer a melhor experiência para todos os gamers! Em nossa loja, você encontrará os lançamentos mais recentes de todas as plataformas — desde consoles como PlayStation, Xbox e Nintendo até os melhores títulos para PC. Além disso, oferecemos acessórios de alta qualidade, selecionados para aprimorar sua jogabilidade e garantir conforto, precisão e diversão. E não para por aí: contamos com promoções exclusivas e ofertas especiais, pensadas especialmente para gamers de verdade que buscam o melhor em equipamentos e entretenimento. Seja você um novato ou um veterano no mundo dos games, nossa loja é o lugar ideal para explorar, descobrir e se equipar para suas próximas aventuras.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <section id="acessorios" class="py-16 px-6 md:px-16 bg-gray-800/40 backdrop-blur-lg rounded-t-3xl" aria-labelledby="acessorios-titulo">
+        <h2 id="acessorios-titulo" class="text-4xl font-bold text-purple-400 mb-12 text-center">Acessórios Gamer</h2>
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-4">
+
+            <div class="bg-gray-900 rounded-2xl shadow-lg p-6 flex flex-col hover:-translate-y-2 hover:shadow-purple-500/40 transition duration-300">
+                <img src="imagens/controlegamer.png" alt="Controle Gamer" class="rounded-xl mb-4">
+                <h3 class="text-lg font-bold">Controle Gamer</h3>
+                <p class="text-gray-400 text-sm flex-grow">Controle sem fio com vibração e alta precisão.</p>
+                <button class="mt-4 bg-purple-600 hover:bg-purple-500 text-white font-bold py-2 px-4 rounded-xl transition">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl shadow-lg p-6 flex flex-col hover:-translate-y-2 hover:shadow-purple-500/40 transition duration-300">
+                <img src="imagens/headset.png" alt="Headset Gamer" class="rounded-xl mb-4">
+                <h3 class="text-lg font-bold">Headset Gamer</h3>
+                <p class="text-gray-400 text-sm flex-grow">Som 7.1 Surround, microfone com cancelamento de ruído.</p>
+                <button class="mt-4 bg-purple-600 hover:bg-purple-500 text-white font-bold py-2 px-4 rounded-xl transition">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl shadow-lg p-6 flex flex-col hover:-translate-y-2 hover:shadow-purple-500/40 transition duration-300">
+                <img src="imagens/teclado.png" alt="Teclado Mecânico" class="rounded-xl mb-4">
+                <h3 class="text-lg font-bold">Teclado Mecânico</h3>
+                <p class="text-gray-400 text-sm flex-grow">Switches mecânicos RGB, resposta ultrarrápida.</p>
+                <button class="mt-4 bg-purple-600 hover:bg-purple-500 text-white font-bold py-2 px-4 rounded-xl transition">Adicionar ao Carrinho</button>
+            </div>
+
+            <div class="bg-gray-900 rounded-2xl shadow-lg p-6 flex flex-col hover:-translate-y-2 hover:shadow-purple-500/40 transition duration-300">
+                <img src="imagens/mouse.png" alt="Mouse Gamer" class="rounded-xl mb-4">
+                <h3 class="text-lg font-bold">Mouse Gamer</h3>
+                <p class="text-gray-400 text-sm flex-grow">DPI ajustável, sensor óptico de alta precisão.</p>
+                <button class="mt-4 bg-purple-600 hover:bg-purple-500 text-white font-bold py-2 px-4 rounded-xl transition">Adicionar ao Carrinho</button>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="jogos" class="py-16 px-6 md:px-16" aria-labelledby="jogos-titulo">
+        <h2 id="jogos-titulo" class="text-4xl font-bold text-purple-400 mb-12 text-center">Lançamentos por Plataforma</h2>
+
+        <h3 class="text-2xl font-bold text-purple-300 mb-6">Xbox Series X/S</h3>
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3 mb-12">
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://www.xbox.com/en-US/games/store/halo-infinite-campaign/9np1p1wfs0lb" target="_blank" class="card-link block">
+                    <img src="imagens/hallo.png" alt="Capa do jogo Halo Infinite" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Halo Infinite</h4>
+                    <p class="text-gray-400 text-sm">Em Halo Infinite, o Master Chief retorna para enfrentar os Desterrados em Zeta Halo, explorando um vasto mundo aberto e combatendo com novas armas e veículos. Inclui uma campanha épica e um multiplayer gratuito com modos clássicos e personalizações.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://www.xbox.com/en-US/games/store/forza-horizon-5-standard-edition/9nkx70bbcdrn" target="_blank" class="card-link block">
+                    <img src="imagens/forza.png" alt="Capa do jogo Forza Horizon 5" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Forza Horizon 5</h4>
+                    <p class="text-gray-400 text-sm">Explore o vasto e dinâmico mundo aberto do México em Forza Horizon 5, com centenas de carros, eventos semanais e condições climáticas realistas. Uma experiência de corrida imersiva e visualmente deslumbrante.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://www.xbox.com/en-us/games/store/gears-5/c2kdnlt2h7dm" target="_blank" class="card-link block">
+                    <img src="imagens/gears.png" alt="Capa do jogo Gears 5" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Gears 5</h4>
+                    <p class="text-gray-400 text-sm">Em Gears 5, Kait Diaz lidera uma missão para desvendar suas origens e a ameaça dos Locust, enfrentando batalhas intensas em uma narrativa emocionante. Inclui modos campanha, Horde, Escape e PvP, com suporte a 4K e 120 FPS no Xbox Series X|S</p>
+                </a>
+            </div>
+        </div>
+
+        <h3 class="text-2xl font-bold text-purple-300 mb-6">PlayStation 5</h3>
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3 mb-12">
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://store.playstation.com/en-us/product/UP9000-PPSA08329_00-GOWRAGNAROK00000" target="_blank" class="card-link block">
+                    <img src="imagens/god of war.png" alt="Capa do jogo God of War Ragnarök" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">God of War Ragnarök</h4>
+                    <p class="text-gray-400 text-sm">Em God of War Ragnarök, Kratos e seu filho Atreus enfrentam o iminente fim do mundo nórdico, explorando os Nove Reinos e desafiando deuses e monstros. Uma jornada épica de paternidade, sacrifício e redenção.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://store.playstation.com/en-us/concept/10002456" target="_blank" class="card-link block">
+                    <img src="imagens/spiderman.png" alt="Capa do jogo Marvel's Spider-Man 2" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Marvel's Spider-Man 2</h4>
+                    <p class="text-gray-400 text-sm">Em Marvel's Spider-Man 2, você alterna entre Peter Parker e Miles Morales para enfrentar o vilão Venom em uma Nova York vibrante e expansiva. Aproveite novas mecânicas de combate e exploração, incluindo as Web Wings para voar entre os arranha-céus.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://store.playstation.com/en-us/product/UP9000-PPSA04072_00-FORBIDDENWESTPS5" target="_blank" class="card-link block">
+                    <img src="imagens/horizon.png" alt="Capa do jogo Horizon Forbidden West" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Horizon Forbidden West</h4>
+                    <p class="text-gray-400 text-sm">Em Horizon Forbidden West, Aloy explora um vasto mundo pós-apocalíptico para salvar a Terra da extinção, enfrentando máquinas ameaçadoras e tribos rivais. Com gráficos impressionantes e mecânicas de combate refinadas, é uma jornada épica de sobrevivência e descoberta.</p>
+                </a>
+            </div>
+        </div>
+
+        <h3 class="text-2xl font-bold text-purple-300 mb-6">Nintendo Switch</h3>
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3 mb-12">
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://www.nintendo.com/au/games/nintendo-switch/the-legend-of-zelda-tears-of-the-kingdom/" target="_blank" class="card-link block">
+                    <img src="imagens/zelda.png" alt="Capa do jogo Zelda: Tears of the Kingdom" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Zelda: Tears of the Kingdom</h4>
+                    <p class="text-gray-400 text-sm">Em Tears of the Kingdom, Link explora Hyrule, ilhas flutuantes e cavernas subterrâneas, enfrentando novos inimigos e desafios. Com habilidades como Ultrahand e Fuse, o jogo oferece uma experiência criativa e expansiva.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://mariokart8.nintendo.com/" target="_blank" class="card-link block">
+                    <img src="imagens/mario.png" alt="Capa do jogo Mario Kart 8 Deluxe" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Mario Kart 8 Deluxe</h4>
+                    <p class="text-gray-400 text-sm">Em Mario Kart 8 Deluxe, participe de corridas emocionantes com personagens clássicos da Nintendo em pistas criativas, usando itens estratégicos para vencer. Divirta-se no modo multiplayer local ou online com amigos e familiares.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://www.nintendo.com/au/games/nintendo-switch/pokemon-scarlet/" target="_blank" class="card-link block">
+                    <img src="imagens/pokemon.png" alt="Capa do jogo Pokémon Scarlet" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Pokémon Scarlet</h4>
+                    <p class="text-gray-400 text-sm">Em Pokémon Scarlet, explore a região de Paldea em um mundo aberto, capture e treine novos Pokémon, e participe de batalhas estratégicas para se tornar um mestre Pokémon.</p>
+                </a>
+            </div>
+        </div>
+
+        <h3 class="text-2xl font-bold text-purple-300 mb-6">Steam (PC)</h3>
+        <div class="grid gap-10 sm:grid-cols-2 lg:grid-cols-3">
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://store.steampowered.com/app/1245620/ELDEN-RING/" target="_blank" class="card-link block">
+                    <img src="imagens/elden.png" alt="Capa do jogo Elden Ring" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Elden Ring</h4>
+                    <p class="text-gray-400 text-sm">Em Elden Ring, aventure-se em um vasto mundo aberto repleto de perigos, chefes desafiadores e segredos ocultos, enfrentando inimigos em combates estratégicos e sombrios.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://store.steampowered.com/app/1091500/Cyberpunk_2077/" target="_blank" class="card-link block">
+                    <img src="imagens/cyber.png" alt="Capa do jogo Cyberpunk 2077" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Cyberpunk 2077</h4>
+                    <p class="text-gray-400 text-sm">Em Cyberpunk 2077, explore a futurista Night City como V, um mercenário em busca de um implante que garante a imortalidade, enfrentando gangues, corporações e escolhas que moldam a história.</p>
+                </a>
+            </div>
+            <div class="bg-gray-900 rounded-2xl p-6 shadow-lg hover:-translate-y-2 transition duration-300 hover:shadow-purple-500/40">
+                <a href="https://store.steampowered.com/app/2132720/Hollow Knight: Silksong/" target="_blank" class="card-link block">
+                    <img src="imagens/silksong.png" alt="Capa do jogo Hollow Knight: Silksong" class="rounded-xl mb-4 w-full h-auto">
+                    <h4 class="font-bold">Hollow Knight: Silksong</h4>
+                    <p class="text-gray-400 text-sm">Assuma o papel de Hornet e explore o misterioso reino de Pharloom, enfrentando inimigos desafiantes e chefes épicos. Uma aventura independente repleta de habilidades únicas e cenários incríveis.</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer id="contato" class="bg-gray-900 text-center py-8">
+        <p class="text-gray-400">© 2025 PIXEL KINGDOM – Todos os direitos reservados</p>
+    </footer>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('opacity-100');
+                        entry.target.classList.remove('opacity-0');
+                    }
+                });
+            }, { threshold: 0.1 }); 
+
+            document.querySelectorAll('.animate-fadeIn').forEach(el => {
+                el.classList.add('opacity-0');
+                el.style.transition = "opacity 1.5s ease";
+                observer.observe(el);
+            });
+        });
+    </script>
+
+</body>
+</html>
